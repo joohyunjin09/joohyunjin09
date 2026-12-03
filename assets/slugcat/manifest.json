@@ -4,9 +4,9 @@
   "character": "white",
   "character_count": 1,
   "source": "github",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "total_contributions": 1025,
-  "seed": 5248651285746330311,
+  "seed": 759293342452013590,
   "duration_seconds": 36.0,
   "physics_hz": 120,
   "sample_fps": 24,
@@ -14,7 +14,7 @@
   "tail_segments": 7,
   "loop_error_before_endpoint_snap_px": 0.0,
   "warmup_cycles": 2,
-  "interest_date": "2026-08-26",
+  "interest_date": "2026-08-25",
   "states": [
     {
       "state": "Idle",
@@ -89,20 +89,20 @@
   ],
   "files": {
     "slugcat-light.svg": {
-      "bytes": 417364,
-      "sha256": "b69070f97628d4b3b83a1311bef69b217ecf7d05f968382441aa2ed6dfc23c34"
+      "bytes": 417496,
+      "sha256": "a4401d7f6174078a3b53870a493b341a8a24aa6a9102fac50bd26adc9cf3dad9"
     },
     "slugcat-light-static.svg": {
-      "bytes": 46172,
-      "sha256": "4e5bf4bb0bbeeacfb55f27dda24f8d1f44c9ac3b7eddc3dd461da8c42b7eb406"
+      "bytes": 46173,
+      "sha256": "1136037641c7c806ee4f47af45da94fc574181dd7438eecef448c8f051c9fa0b"
     },
     "slugcat-dark.svg": {
-      "bytes": 417364,
-      "sha256": "57757eeb7c7889f6eda890f620b9b844d71d4eca21d243077e4b3b6ffc4a1db4"
+      "bytes": 417496,
+      "sha256": "999bfafe2891d4d410015de402fd4ad75442989522386f6c3a4d63a7b45bf576"
     },
     "slugcat-dark-static.svg": {
-      "bytes": 46172,
-      "sha256": "82457d36bc05315241c1f87c16d1d23875433cf9f82f3748c07dd95a731e2252"
+      "bytes": 46173,
+      "sha256": "d99d05d0835253cc25b37475152fce36d1bcbad8ebe8abd771f39ad89182859e"
     }
   }
 }
