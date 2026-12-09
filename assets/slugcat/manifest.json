@@ -4,9 +4,9 @@
   "character": "white",
   "character_count": 1,
   "source": "github",
-  "as_of": "2026-12-08",
-  "total_contributions": 1022,
-  "seed": 13358483157832375815,
+  "as_of": "2026-12-09",
+  "total_contributions": 1014,
+  "seed": 6104735739840410745,
   "duration_seconds": 36.0,
   "physics_hz": 120,
   "sample_fps": 24,
@@ -14,7 +14,7 @@
   "tail_segments": 7,
   "loop_error_before_endpoint_snap_px": 0.0,
   "warmup_cycles": 2,
-  "interest_date": "2026-07-24",
+  "interest_date": "2026-08-25",
   "states": [
     {
       "state": "Idle",
@@ -24,85 +24,85 @@
     {
       "state": "Walk",
       "start_seconds": 2.3,
-      "duration_seconds": 4.8
+      "duration_seconds": 5.8
     },
     {
       "state": "Idle",
-      "start_seconds": 7.1,
+      "start_seconds": 8.1,
       "duration_seconds": 0.9
     },
     {
       "state": "Walk",
-      "start_seconds": 8.0,
-      "duration_seconds": 3.771
+      "start_seconds": 9.0,
+      "duration_seconds": 4.557
     },
     {
       "state": "Inspect",
-      "start_seconds": 11.771,
+      "start_seconds": 13.557,
       "duration_seconds": 2.3
     },
     {
       "state": "Crouch",
-      "start_seconds": 14.071,
+      "start_seconds": 15.857,
       "duration_seconds": 0.28
     },
     {
       "state": "Hop",
-      "start_seconds": 14.351,
+      "start_seconds": 16.137,
       "duration_seconds": 0.72
     },
     {
       "state": "Land",
-      "start_seconds": 15.071,
+      "start_seconds": 16.857,
       "duration_seconds": 0.5
     },
     {
       "state": "Idle",
-      "start_seconds": 15.571,
+      "start_seconds": 17.357,
       "duration_seconds": 0.7
     },
     {
       "state": "Turn",
-      "start_seconds": 16.271,
+      "start_seconds": 18.057,
       "duration_seconds": 0.85
     },
     {
       "state": "Walk",
-      "start_seconds": 17.121,
-      "duration_seconds": 9.163
+      "start_seconds": 18.907,
+      "duration_seconds": 10.907
     },
     {
       "state": "Inspect",
-      "start_seconds": 26.284,
+      "start_seconds": 29.814,
       "duration_seconds": 1.5
     },
     {
       "state": "Turn",
-      "start_seconds": 27.784,
+      "start_seconds": 31.314,
       "duration_seconds": 0.85
     },
     {
       "state": "Idle",
-      "start_seconds": 28.634,
-      "duration_seconds": 7.366
+      "start_seconds": 32.164,
+      "duration_seconds": 3.836
     }
   ],
   "files": {
     "slugcat-light.svg": {
-      "bytes": 369446,
-      "sha256": "4a55ce0bf22185fd2046a97677fedcd93134e34d1a25fc7e1f72bae532640675"
+      "bytes": 403641,
+      "sha256": "232f3fd5da3b173bf0947e0375846770834095efe7e36cf4f2564116626b9fbc"
     },
     "slugcat-light-static.svg": {
-      "bytes": 46167,
-      "sha256": "1bad89232701e0f6a7168e50b5b78a95b95332ab0b31b17c97b74b8585480cb5"
+      "bytes": 46164,
+      "sha256": "3379539c463b33b850e200b5f4e722c04df5c0d4ff41dee4f87420184b9b0486"
     },
     "slugcat-dark.svg": {
-      "bytes": 369446,
-      "sha256": "e66612e62a0ed607e6fff069bf4aa610d0c5d4cb1a18f114769095da63dfa3b7"
+      "bytes": 403641,
+      "sha256": "7dc87733cff90ef402af28961bcbecb46fd4bb03f54ef2012c62f8fd3515f302"
     },
     "slugcat-dark-static.svg": {
-      "bytes": 46167,
-      "sha256": "0c90d13b4fc5d0870dff938972edfbd3e57f8fe77fe9aa2ec231bcbd64f650aa"
+      "bytes": 46164,
+      "sha256": "abc47635747bb72c050d2310c48a2b2f0e23c909ffbf5c3bb0571f801493fff9"
     }
   }
 }
